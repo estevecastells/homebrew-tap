@@ -32,7 +32,7 @@ brew install estevecastells/tap/vroom-cli
 
 | Package | Type | macOS | Description | Repo |
 | --- | :---: | :---: | --- | --- |
-| `macbrightness` | Cask | 26+ (Tahoe) | External monitor brightness from the menu bar and brightness keys over DDC/CI | [macbrightness](https://github.com/estevecastells/macbrightness) |
+| `macbrightness` | Cask | 14+ (Sonoma) | External monitor brightness from the menu bar and brightness keys over DDC/CI | [macbrightness](https://github.com/estevecastells/macbrightness) |
 | `menunest` | Cask | 26+ (Tahoe) | Group menu bar icons and open them in a bar below, not beside the notch | [menunest](https://github.com/estevecastells/menunest) |
 | `webcam-bright` | Cask | 14+ (Sonoma) | Auto exposure for your face on USB webcams from the menu bar | [webcam-bright](https://github.com/estevecastells/webcam-bright) |
 | `vroom` | Cask | 14+ (Sonoma) | Open-source Loom alternative: local recording, R2 upload, and local Whisper subtitles | [vroom](https://github.com/estevecastells/vroom) |

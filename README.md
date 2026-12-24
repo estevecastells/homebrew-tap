@@ -6,6 +6,8 @@ Official [Homebrew](https://brew.sh) tap for [Esteve Castells](https://github.co
 
 ```sh
 brew tap estevecastells/tap
+# On Homebrew 7+, trust the tap once:
+brew trust estevecastells/tap
 ```
 
 Install any app with `--no-quarantine` (apps are currently ad-hoc signed and not notarized with an Apple Developer ID):
